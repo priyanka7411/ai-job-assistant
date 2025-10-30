@@ -51,10 +51,10 @@ streamlit run app.py
 ## 📸 Screenshots
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshot/dashboard.png)
 
 ### Job Search
-![Job Search](screenshots/job-search.png)
+![Job Search](screenshot/job-search.png)
 
 ### Document Generation
 ![Application Tracker](screenshot/applivcation_tracker.png)
